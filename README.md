@@ -15,7 +15,7 @@
 
 ---
 
-### 🧑‍💻 about
+### 🧑‍💻 About
 
 - Mostly writing C#, TS, and some Python.
 - Working on web apps, cloud stuff, & Unity on the side.
@@ -24,7 +24,7 @@
 
 ---
 
-### 🧰 tools
+### 🧰 Tools
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=sharp&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
