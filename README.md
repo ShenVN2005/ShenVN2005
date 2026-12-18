@@ -1,8 +1,6 @@
 <div align="center">
 
-# hi, i'm nam
-
-just writing code, breaking stuff, and fixing it at 2am.
+# hi, i'm Nam
 
 <p>
   <a href="mailto:namnguyen.baoyen@gmail.com">
@@ -17,15 +15,16 @@ just writing code, breaking stuff, and fixing it at 2am.
 
 ---
 
-### about me
+### about
 
-- dual-booting **Fedora** and **Windows** (mostly because games exist).
-- messing around with C#, TypeScript, Python, and Unity.
-- if a repo is private, it's probably still broken.
+- Mostly writing C#, TypeScript, and some Python.
+- Ưorking on web apps, cloud stuff, and Unity on the side.
+- Dual booting Fedora and Windows, because Unity refuses to let me leave.
+- Most of my best commits happen around 2am.
 
 ---
 
-### stack
+### tools
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=sharp&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
