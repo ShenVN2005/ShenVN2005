@@ -1,6 +1,6 @@
 <div align="center">
 
-# hi, i'm Nam 👋
+# Hi, I'm Nam 👋
 
 <p>
   <a href="mailto:namnguyen.baoyen@gmail.com">
